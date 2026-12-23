@@ -30,11 +30,11 @@ export const FooterSection = () => {
                                     Find me online
                                 </div>
                         {footerLinks.map((link) => (
-                            <a href={link.href} key={link.title}
-                                className='inline-flex items-center gap-1.5 cursor-pointer' target="_blank" rel="noopener noreferrer">
+                            <span key={link.title} aria-disabled="true"
+                                className='inline-flex items-center gap-1.5 opacity-50 cursor-not-allowed select-none'>
                                 <span className='font-semibold'>{link.title}</span>
                                 <ArrowUpRightIcon className='size-4' />
-                            </a>
+                            </span>
                         ))}
                     </nav>
                 </div>

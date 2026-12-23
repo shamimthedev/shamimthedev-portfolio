@@ -18,15 +18,18 @@ export const ContactSection = () => {
                             </p>
                         </div>
                         <div>
-                            <a href="mailto:shamimthedev@gmail.com?subject=Frontend Project Inquiry&body=Hi Shamim,%0D%0A%0D%0AI came across your portfolio and would love to discuss a potential opportunity." className='cursor-pointer'>
-                                <button className="text-white bg-gray-900 inline-flex items-center px-6 h-12 rounded-xl gap-2 w-max border border-gray-900 cursor-pointer">
-                                    <span className="font-semibold">Start a Conversation</span>
-                                    <ArrowUpRightIcon className="size-4" />
-                                </button>
-                                <p className="text-xs text-gray-900/70 mt-2">
-                                    Usually replies within 24 hours
-                                </p>
-                            </a>
+                            <button
+                                type="button"
+                                disabled
+                                aria-disabled="true"
+                                className="text-white bg-gray-900 inline-flex items-center px-6 h-12 rounded-xl gap-2 w-max border border-gray-900 opacity-50 cursor-not-allowed"
+                            >
+                                <span className="font-semibold">Start a Conversation</span>
+                                <ArrowUpRightIcon className="size-4" />
+                            </button>
+                            <p className="text-xs text-gray-900/70 mt-2">
+                                Usually replies within 24 hours
+                            </p>
                         </div>
                     </div>
                 </div>

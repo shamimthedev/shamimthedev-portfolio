@@ -77,18 +77,26 @@ export const HeroSection = () => {
           </p>
         </div>
         <div className="flex flex-col md:flex-row justify-center items-center mt-8 gap-4">
-          <a href='#projects' className="inline-flex items-center gap-2 border border-white/15 px-5 h-12 rounded-xl relative z-50">
+          <button
+            type="button"
+            disabled
+            aria-disabled="true"
+            className="inline-flex items-center gap-2 border border-white/15 px-5 h-12 rounded-xl relative z-50 opacity-50 cursor-not-allowed"
+          >
             <span className="font-semibold">Explore My Work</span>
             {/* down arrow icon */}
             <ArrowDown className='size-4' />
-          </a>
-          <a href="/Md_Shamim_Hossain_Full_Stack_Developer.pdf" download="Md_Shamim_Hossain_Full_Stack_Developer.pdf"
-            className="inline-flex items-center gap-2 border border-white bg-white text-gray-900 px-5 h-12 rounded-xl hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-600 cursor-pointer relative z-50"
-            aria-label="Download CV"
+          </button>
+          <button
+            type="button"
+            disabled
+            aria-disabled="true"
+            className="inline-flex items-center gap-2 border border-white bg-white text-gray-900 px-5 h-12 rounded-xl relative z-50 opacity-50 cursor-not-allowed"
+            aria-label="Download CV (disabled)"
           >
             <Download className='size-4 text-gray-900' />
             <span className="font-semibold">Download Resume</span>
-          </a>
+          </button>
         </div>
       </div>
     </section>
